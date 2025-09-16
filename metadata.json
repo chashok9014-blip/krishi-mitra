@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Krishi Mitra",
+  "description": "An AI-powered advisory system for farmers, providing support for queries via text, voice, and image uploads in multiple languages. It offers solutions for crop diseases, weather forecasts, and market information.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
